@@ -13,7 +13,7 @@ public class Arraytwo {
                 prefix[i] = prefix[i-1] + max_subarray_prefix[i]; 
 
             }
-            okay okayy
+            
             for(int i = 0 ; i< max_subarray_prefix.length ; i++ ){
                 int start = i;
                 for(int j = i ; j< max_subarray_prefix.length ; j++){
