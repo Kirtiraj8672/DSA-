@@ -27,7 +27,7 @@ public class RecursionBasics {
 
             System.out.print(n + " ");
         }
-
+        //FACTORIAL 
         public static int fact(int n ){
 
             if(n == 0 ){
