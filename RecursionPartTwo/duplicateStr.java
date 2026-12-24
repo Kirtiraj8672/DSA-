@@ -9,7 +9,7 @@ public class duplicateStr {
         boolean map[] ){
 
             //basecase 
-            
+             
             if(idx == str.length()){
                 System.out.println(newStr);
                 return ;
