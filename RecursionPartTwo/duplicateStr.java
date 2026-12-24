@@ -11,9 +11,15 @@ public class duplicateStr {
             //basecase 
 
             if(idx == str.length()){
-                
-
+                System.out.println(newStr);
+                return ;
             }
+
+            //kaam or work 
+
+            char currChar = 
+
+
 
     } 
     public static void main (String[] args){
