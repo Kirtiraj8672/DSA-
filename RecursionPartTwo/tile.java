@@ -8,6 +8,10 @@ public class tile {
         if(n == 0 || n == 1){
             return 1;
         }
+
+        //work 
+
+        return (n-1) + (n-2);
     }
     
 
