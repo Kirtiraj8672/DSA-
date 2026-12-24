@@ -17,7 +17,9 @@ public class duplicateStr {
 
             //kaam or work 
 
-            char currChar = 
+            char currChar = str.charAt(idx);
+            
+            if(map[currChar-a]=)
 
 
 
