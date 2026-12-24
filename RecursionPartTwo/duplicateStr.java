@@ -34,7 +34,10 @@ public class duplicateStr {
     public static void main (String[] args){
 
         String str = "appnnacollege";
-        removeDuplicates(str, 0, null, null);
+        boolean map[] = new boolean[26];
+        StringBuilder newStr = new StringBuilder();
+
+        removeDuplicates(str, 0, newStr, map);
     }
     
 }
