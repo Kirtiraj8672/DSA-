@@ -12,7 +12,13 @@ public class tile {
         //work 
 
         //vertical tiles
-        int fnm1 = titlingProblem(n-1) (n-1)
+        int fnm1 = titlingProblem(n-1);
+
+         //Horizontal tiles
+        int fnm2 = titlingProblem(n-2);
+
+        int total
+
     }
     
 
