@@ -27,10 +27,7 @@ public class duplicateStr {
                 removeDuplicates(str, idx+1, newStr.append(currChar), map);
 
             }
-
-
-
-    } 
+        } 
     public static void main (String[] args){
 
         String str = "appnnacollege";
