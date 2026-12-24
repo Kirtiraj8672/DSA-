@@ -17,7 +17,9 @@ public class tile {
          //Horizontal tiles
         int fnm2 = titlingProblem(n-2);
 
-        int total
+        int totalWays = fnm1 + fnm2 ;
+
+        return totalWays;
 
     }
     
