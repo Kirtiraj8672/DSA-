@@ -33,7 +33,8 @@ public class duplicateStr {
     } 
     public static void main (String[] args){
 
-        String str = "apnna";
+        String str = "appnnacollege";
+        removeDuplicates(str, 0, null, null);
     }
     
 }
