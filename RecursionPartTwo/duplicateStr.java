@@ -22,6 +22,10 @@ public class duplicateStr {
             if(map[currChar-'a'] == true){
                 //duplicate 
                 removeDuplicates(str, idx+1, newStr, map);
+            } else {
+                map[currChar - 'a'] = true;
+                removeDuplicates(str, idx+1, newStr.append(currChar), map);
+
             }
 
 
