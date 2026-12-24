@@ -26,7 +26,10 @@ public class tile {
 
     public static void main(String[] args) {
 
-        syst
+        System.out.println(titlingProblem(3 )+ " ways ");
+        System.out.println(titlingProblem(0 )+ " ways ");
+        System.out.println(titlingProblem(1 )+ " ways ");
+        System.out.println(titlingProblem(30 )+ " ways ");
         
     }
 }

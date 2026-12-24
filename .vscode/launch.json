@@ -6,6 +6,13 @@
     "configurations": [
         {
             "type": "java",
+            "name": "tile",
+            "request": "launch",
+            "mainClass": "RecursionPartTwo.tile",
+            "projectName": "DSA _fa48ee0d"
+        },
+        {
+            "type": "java",
             "name": "RecursionBasics",
             "request": "launch",
             "mainClass": "RecursionBasics",
