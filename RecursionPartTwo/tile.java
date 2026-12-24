@@ -11,7 +11,8 @@ public class tile {
 
         //work 
 
-        return (n-1) + (n-2);
+        //vertical tiles
+        int fnm1 = titlingProblem(n-1) (n-1)
     }
     
 
