@@ -22,12 +22,12 @@ public class praticequestions {
     public static void main(String[] args) {
         
         //question 1 
-        System.out.println("Question 1");
+        System.out.println("Question 1 :- find occurence of number and print index where number is present");
         int[] arr = {3,2,4,5,6,2,7,2,2};
 
         findOcc(2, 0, arr);
 
         //question 2 
-        System.out.println("Question 2");
+        System.out.println("Question 2 :- ");
     }
 }
