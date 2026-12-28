@@ -3,7 +3,7 @@ package RecursionPartTwo;
 public class binarystringproblem {
 
 
-    public static void printBinaryStrings(int n , int lastPlace , StringBuilder str){
+    public static void printBinaryStrings(int n , int lastPlace , String str){
         //basecase
         if(n == 0){
             System.out.println(str);
