@@ -2,7 +2,7 @@ package RecursionPartTwo;
 
 public class praticequestions {
     
-        //question 1 
+        //question 1 find occurence of number and print index where number is present 
         public static void findOcc(int key , int index , int[] arr){
             //basecase 
             if(index == arr.length){
@@ -28,6 +28,6 @@ public class praticequestions {
         findOcc(2, 0, arr);
 
         //question 2 
-        System.out.println("Question 1");
+        System.out.println("Question 2");
     }
 }
