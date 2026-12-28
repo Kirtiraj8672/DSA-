@@ -28,6 +28,6 @@ public class praticequestions {
         findOcc(2, 0, arr);
 
         //question 2 
-        System.out.println("Question 2 :- ");
+        System.out.println("Question 2 :- convert number into string  ");
     }
 }
