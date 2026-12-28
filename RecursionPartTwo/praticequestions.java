@@ -5,12 +5,12 @@ public class praticequestions {
         //question 1 
         public static void findOcc(int key , int index , int[] arr){
             //basecase 
-            if(arr[index] == arr.length){
+            if(index == arr.length){
                 return ;
             }
             //kaam 
             if(arr[index] == key){
-                System.out.print(index);
+                System.out.print(index+"");
             }
             //callback
             findOcc(key, index+1, arr);
