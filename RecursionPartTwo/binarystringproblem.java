@@ -7,6 +7,7 @@ public class binarystringproblem {
         //basecase
         if(n == 0){
             System.out.println(str);
+            return;
         }
 
         //kaam
@@ -15,14 +16,12 @@ public class binarystringproblem {
     
             printBinaryStrings(n-1, 1, str.append("1"));
         } 
-            
-            
-        
 
     }
 
     public static void main(String[] args) {
         
+        printBinaryStrings(3, 0, "");
     }
     
 }
