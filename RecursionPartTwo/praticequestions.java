@@ -20,12 +20,22 @@ public class praticequestions {
 
         public static void toString(int num ){
 
-            String [] digitWords = {"zero" ,"one","two","three","four","five" , "six" , "seven" , "eight" ,"nine"};
+            String [] digitWords = {"zero",
+                                    "one",
+                                    "two",
+                                    "three",
+                                    "four",
+                                    "five",
+                                    "six",
+                                    "seven",
+                                    "eight",
+                                    "nine" };
             //basecase
             if(num == 0){
                 return ;
             }
             //kaam
+            
 
 
             //callback 
