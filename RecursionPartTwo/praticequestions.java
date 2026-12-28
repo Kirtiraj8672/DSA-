@@ -39,7 +39,7 @@ public class praticequestions {
 
             //callback 
             toString(num/10);
-            System.out.println(null);
+            System.out.println(digitWords[digit]);
 
         }
 
@@ -55,5 +55,7 @@ public class praticequestions {
 
         //question 2 
         System.out.println("Question 2 :- convert number into string");
+        int num = 1
+        System.out.println();
     }
 }
