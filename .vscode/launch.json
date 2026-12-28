@@ -6,6 +6,13 @@
     "configurations": [
         {
             "type": "java",
+            "name": "praticequestions",
+            "request": "launch",
+            "mainClass": "RecursionPartTwo.praticequestions",
+            "projectName": "DSA _fa48ee0d"
+        },
+        {
+            "type": "java",
             "name": "binarystringproblem",
             "request": "launch",
             "mainClass": "RecursionPartTwo.binarystringproblem",
