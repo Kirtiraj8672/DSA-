@@ -12,17 +12,17 @@ public class praticequestions {
             if(arr[index] == key){
                 System.out.print(index);
             }
-
             //callback
-            findOcc(key, index, arr);
+            findOcc(key, index+1, arr);
 
-            
         }
 
 
     public static void main(String[] args) {
         
         //question 1 
+        int[] arr = {3,2,4,5,6,2,7,};
+        findOcc(2, 0, null);
 
     }
 }
