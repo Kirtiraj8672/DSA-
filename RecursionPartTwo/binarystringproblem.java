@@ -5,16 +5,19 @@ public class binarystringproblem {
 
     public static void printBinaryStrings(int n , int lastPlace , StringBuilder str){
         //basecase
+        if(n == 0){
+            System.out.println(str);
+        }
 
         //kaam
+        printBinaryStrings(n-1, 0, str.append("0"));
         if(lastPlace == 0){
-            //place 0 on chair n 
-            printBinaryStrings(n-1, 0, str.append("0"));
+    
             printBinaryStrings(n-1, 1, str.append("1"));
-        } else {
+        } 
             
-            printBinaryStrings(n-1, 0, str.append("0"));
-        }
+            
+        
 
     }
 
