@@ -19,10 +19,15 @@ public class praticequestions {
         //question 2 convert number into string"
 
         public static void toString(int num ){
-            //basecase
-            if()
 
+            int[] digitWords = {"zero" ,"one","two"
+            };
+            //basecase
+            if(num == 0){
+                return ;
+            }
             //kaam
+
 
             //callback 
 
