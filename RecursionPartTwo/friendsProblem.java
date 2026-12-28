@@ -16,9 +16,9 @@ public class friendsProblem {
     }
 
 
-    public static void main(String[] args3 {
+    public static void main(String[] args) {
 
-        System.out.println(friendsParing(4));
+        System.out.println(friendsParing(3));
         
 
     }
