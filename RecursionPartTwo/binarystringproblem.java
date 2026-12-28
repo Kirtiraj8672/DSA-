@@ -3,11 +3,13 @@ package RecursionPartTwo;
 public class binarystringproblem {
 
 
-    public static void printBinaryStrings(int n , int lastplace , String str){
+    public static void printBinaryStrings(int n , int lastPlace , StringBuilder str){
         //basecase
 
         //kaam
-        if()
+        if(lastPlace == 0){
+            
+        }
 
     }
 
