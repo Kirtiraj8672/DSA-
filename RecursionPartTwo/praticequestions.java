@@ -35,10 +35,11 @@ public class praticequestions {
                 return ;
             }
             //kaam
-            
-
+             int digit = num % 10;
 
             //callback 
+            toString(num/10);
+            System.out.println(null);
 
         }
 
