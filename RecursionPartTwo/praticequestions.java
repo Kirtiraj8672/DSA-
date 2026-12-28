@@ -17,19 +17,13 @@ public class praticequestions {
 
         }
         //question 2 convert number into string"
+         static String[] digitWords = {
+            "zero", "one", "two", "three", "four",
+            "five", "six", "seven", "eight", "nine"
+        };
 
         public static void toString(int num ){
 
-            String [] digitWords = {"zero",
-                                    "one",
-                                    "two",
-                                    "three",
-                                    "four",
-                                    "five",
-                                    "six",
-                                    "seven",
-                                    "eight",
-                                    "nine" };
             //basecase
             if(num == 0){
                 return ;
