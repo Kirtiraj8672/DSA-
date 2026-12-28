@@ -18,7 +18,15 @@ public class praticequestions {
         }
         //question 2 convert number into string"
 
-        public static 
+        public static void toString(int num ){
+            //basecase
+            if()
+
+            //kaam
+
+            //callback 
+
+        }
 
 
     public static void main(String[] args) {
