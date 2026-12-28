@@ -10,7 +10,7 @@ public class praticequestions {
             }
             //kaam 
             if(arr[index] == key){
-                System.out.print(index+"");
+                System.out.print(index+" ");
             }
             //callback
             findOcc(key, index+1, arr);
