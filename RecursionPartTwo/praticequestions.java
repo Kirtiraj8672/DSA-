@@ -5,7 +5,9 @@ public class praticequestions {
         //question 1 
         public static int findOcc(int key , int index , int[] arr){
             //basecase 
-            if(arr[i] == index)
+            if(arr[i] == arr.length()){
+                
+            }
 
             //kaam 
 
