@@ -20,8 +20,7 @@ public class praticequestions {
 
         public static void toString(int num ){
 
-            int[] digitWords = {"zero" ,"one","two"
-            };
+            String [] digitWords = {"zero" ,"one","two","three","four","five" , "six" , "seven" , "eight" ,"nine"};
             //basecase
             if(num == 0){
                 return ;
