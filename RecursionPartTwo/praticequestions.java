@@ -9,7 +9,12 @@ public class praticequestions {
                 return ;
             }
             //kaam 
-            if()
+            if(arr[index] == key){
+                System.out.print(index);
+            }
+
+            //callback
+            findOcc(key, index, arr);
 
             
         }
